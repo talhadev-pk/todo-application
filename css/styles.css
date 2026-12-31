@@ -130,3 +130,20 @@ footer {
   font-size: 0.875rem;
   padding-bottom: 28px;
 }
+form {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+@media (min-width: 700px) {
+  form {
+    flex-direction: row;
+    align-items: end;
+    flex-wrap: wrap;
+  }
+
+  li {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+}
